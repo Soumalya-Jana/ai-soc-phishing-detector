@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .glass {
+    background: rgba(17, 24, 39, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid #1f2937;
+  }
+  
+  .glass-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .glass-hover:hover {
+    background: rgba(31, 41, 55, 0.55);
+    border-color: #374151;
+    transform: translateY(-2px);
+  }
+  
+  .glow-safe {
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.12);
+  }
+  
+  .glow-warning {
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.12);
+  }
+  
+  .glow-threat {
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.12);
+  }
+  
+  .glow-blue {
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.12);
+  }
+}
